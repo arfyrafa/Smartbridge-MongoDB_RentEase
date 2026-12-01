@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+
+# Uploaded property images (keep folder tracked via .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs & caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+coverage/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local helper notes/prompts (keep locally only)
+DEMO_VIDEO_SCRIPT.md
+SMARTBRIDGE_PHASE_WISE_PACK.md
+PHASE_WISE_TEMPLATE.md
+DOCUMENTATION_PROMPT.md
